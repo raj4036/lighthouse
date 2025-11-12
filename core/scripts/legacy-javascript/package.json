@@ -10,9 +10,9 @@
     "browserify": "^16.5.0",
     "caniuse-lite": "^1.0.30001706",
     "core-js-compat": "^3.41.0",
-    "esbuild": "^0.25.1",
+    "esbuild": "^0.25.11",
     "glob": "^7.1.6",
-    "rollup": "^4.36.0",
+    "rollup": "^4.52.5",
     "terser": "^5.38.2"
   },
   "dependencies": {}
